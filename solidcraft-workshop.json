@@ -1,0 +1,28 @@
+{
+    "schema":  1,
+    "id":  "symetrie-fermee",
+    "name":  "Symétrie fermée",
+    "kind":  "plugin",
+    "version":  "0.1.0",
+    "licence":  "MIT",
+    "min_app_version":  "0.72.0",
+    "summary":  "Copie le demi-contour de l\u0027autre côté de l\u0027axe, enlève l\u0027axe, et réunit les traits alignés. Le résultat est un seul contour, sans point au milieu.",
+    "description":  "README.md",
+    "category":  "tools",
+    "tags":  [
+                 "symetrie",
+                 "esquisse"
+             ],
+    "permissions":  [
+                        "commands:document",
+                        "commands:plugin",
+                        "commands:selection",
+                        "commands:sketch"
+                    ],
+    "files":  [
+                  {
+                      "path":  "symetrie-fermee-0.1.0.zip",
+                      "role":  "package"
+                  }
+              ]
+}

@@ -1,8 +1,10 @@
 # Symétrie fermée
 
-Plugiciel SolidCraft.
+![Symétrie fermée](couverture.png)
 
 Copie le demi-contour de l'autre côté de l'axe, enlève l'axe, et réunit les traits alignés. Le résultat est un seul contour, sans point au milieu.
+
+L'image montre un contour simple, fermé d'un seul trait.
 
 Version actuelle : 0.1.0
 
